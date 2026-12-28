@@ -14,7 +14,7 @@ Each entry says what the tool does, whether you can use it for free, and whether
 
 Rules: one entry per product. Tools only, no agencies or services. No affiliate, tracking or shortened links. Links are plain Markdown links; we make no promise about link attributes or rankings. Reviewed within 48 hours. No fork? Use the "Add a tool" issue form.
 
-**143 tools**: 43 free, 39 with a free tier, 61 paid. 62 have an MCP server. Links last checked on 2026-12-23.
+**143 tools**: 43 free, 39 with a free tier, 61 paid. 62 have an MCP server. Links last checked on 2026-12-28.
 
 ## Contents
 
