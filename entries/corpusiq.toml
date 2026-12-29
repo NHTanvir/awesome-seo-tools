@@ -1,0 +1,11 @@
+name = "CorpusIQ"
+url = "https://www.corpusiq.io/skill/ai-seo"
+category = "ai-visibility"
+blurb = "Shows which AI assistant prompts surface a brand, from tests you supply, and the content, schema and citation gaps behind misses."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.corpusiq.io/docs/api"
+mcp_server = "https://www.corpusiq.io/mcp"
+maintainer = false
