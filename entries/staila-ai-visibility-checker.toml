@@ -1,0 +1,11 @@
+name = "Staila AI Visibility Checker"
+url = "https://staila.app/ai-visibility-checker"
+category = "ai-visibility"
+blurb = "Asks ChatGPT, Gemini and Claude five buyer questions and shows if they name a brand, and who they name instead."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
