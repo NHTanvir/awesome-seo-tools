@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 143,
+  "count": 144,
   "tools": [
     {
       "name": "AccuRanker",
@@ -239,6 +239,20 @@
       "mcp_server": null,
       "maintainer": false,
       "health": "ok"
+    },
+    {
+      "name": "CorpusIQ",
+      "url": "https://www.corpusiq.io/skill/ai-seo",
+      "category": "ai-visibility",
+      "blurb": "Shows which AI assistant prompts surface a brand, from tests you supply, and the content, schema and citation gaps behind misses.",
+      "pricing": "paid",
+      "free_tier": false,
+      "open_source": false,
+      "repo": null,
+      "api": "https://www.corpusiq.io/docs/api",
+      "mcp_server": "https://www.corpusiq.io/mcp",
+      "maintainer": false,
+      "health": "unchecked"
     },
     {
       "name": "Dashword",
