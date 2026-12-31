@@ -1,0 +1,11 @@
+name = "MuseTool"
+url = "https://musetool.online"
+category = "content"
+blurb = "Free browser-based SEO utilities, including meta tag and robots.txt generators and an SEO audit checklist, with no signup."
+free_tier = "Free: all tools run in the browser with no signup or card."
+pricing_model = "free"
+api = "none"
+mcp = "none"
+added = "2026-12-26"
+maintainer = true
+verified = "2026-12-26"
