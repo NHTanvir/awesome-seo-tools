@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 144,
+  "count": 146,
   "tools": [
     {
       "name": "AccuRanker",
@@ -57,6 +57,20 @@
       "mcp_server": "https://ahrefs.com/seo-mcp",
       "maintainer": false,
       "health": "ok"
+    },
+    {
+      "name": "AI Crawler Check",
+      "url": "https://sigzenai.com/free-tools/ai-crawler-check",
+      "category": "ai-visibility",
+      "blurb": "Reads a site's robots.txt and reports the rules for 16 named crawlers, including GPTBot and ClaudeBot, one by one.",
+      "pricing": "free",
+      "free_tier": true,
+      "open_source": false,
+      "repo": null,
+      "api": null,
+      "mcp_server": null,
+      "maintainer": false,
+      "health": "unchecked"
     },
     {
       "name": "AIOSEO",
@@ -1751,6 +1765,20 @@
       "mcp_server": "https://docs.squirrelscan.com/developers/mcp",
       "maintainer": false,
       "health": "ok"
+    },
+    {
+      "name": "Staila AI Visibility Checker",
+      "url": "https://staila.app/ai-visibility-checker",
+      "category": "ai-visibility",
+      "blurb": "Asks ChatGPT, Gemini and Claude five buyer questions and shows if they name a brand, and who they name instead.",
+      "pricing": "free",
+      "free_tier": true,
+      "open_source": false,
+      "repo": null,
+      "api": null,
+      "mcp_server": null,
+      "maintainer": false,
+      "health": "unchecked"
     },
     {
       "name": "starlight-llms-txt",

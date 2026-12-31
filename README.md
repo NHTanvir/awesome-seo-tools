@@ -14,7 +14,7 @@ Each entry says what the tool does, whether you can use it for free, and whether
 
 Rules: one entry per product. Tools only, no agencies or services. No affiliate, tracking or shortened links. Links are plain Markdown links; we make no promise about link attributes or rankings. Reviewed within 48 hours. No fork? Use the "Add a tool" issue form.
 
-**144 tools**: 43 free, 39 with a free tier, 62 paid. 63 have an MCP server. Links last checked on 2026-12-28.
+**146 tools**: 45 free, 39 with a free tier, 62 paid. 63 have an MCP server. Links last checked on 2026-12-28.
 
 ## Contents
 
@@ -145,6 +145,7 @@ Manage business listings and see how a location ranks on the map.
 
 See if AI assistants mention a brand, what they say and which pages they cite. Answers change from run to run, so read the numbers as samples.
 
+- [AI Crawler Check](https://sigzenai.com/free-tools/ai-crawler-check) - Reads a site's robots.txt and reports the rules for 16 named crawlers, including GPTBot and ClaudeBot, one by one. Free.
 - [Am I On AI](https://www.amionai.com/) - Checks if ChatGPT and other assistants recommend a business, with a competitor comparison. Paid.
 - [CorpusIQ](https://www.corpusiq.io/skill/ai-seo) - Shows which AI assistant prompts surface a brand, from tests you supply, and the content, schema and citation gaps behind misses. Paid, [API](https://www.corpusiq.io/docs/api), [MCP server](https://www.corpusiq.io/mcp).
 - [Elmo](https://www.elmohq.com/) - Self-hosted or cloud tracking of brand mentions in ChatGPT, Perplexity and Gemini. Free tier, [open source](https://github.com/elmohq/elmo), [API](https://www.elmohq.com/docs/api), [MCP server](https://www.elmohq.com/features/api-and-mcp).
@@ -167,6 +168,7 @@ See if AI assistants mention a brand, what they say and which pages they cite. A
 - [Rankscale](https://rankscale.ai/) - Compares brands across AI engines by prompt, country and language. Paid, [API](https://rankscale.ai/api), [MCP server](https://rankscale.ai/mcp).
 - [Scrunch](https://scrunch.com/) - Monitors a brand in AI search and serves pages made for AI agents. Paid.
 - [SE Visible](https://visible.seranking.com/) - Brand tracking in AI answers by the makers of SE Ranking, with sources and competitors. Paid, [API](https://seranking.com/api/se-visible/).
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) - Asks ChatGPT, Gemini and Claude five buyer questions and shows if they name a brand, and who they name instead. Free.
 - [Superlines](https://www.superlines.io/) - Share of voice, citations and competitors in AI answers, for marketing teams. Paid, [API](https://www.superlines.io/platform/mcp-api), [MCP server](https://www.superlines.io/platform/mcp-api).
 - [Trakkr](https://trakkr.ai/) - Follows visibility and citations across eight AI models, with AI crawler and traffic data. Paid, [API](https://trakkr.ai/learn/api), [MCP server](https://trakkr.ai/mcp).
 - [Writesonic](https://writesonic.com/) - Tracks mentions and sentiment in AI answers, and writes content to close gaps. Paid, [API](https://apidocs.writesonic.com/), [MCP server](https://writesonic.com/mcp).
