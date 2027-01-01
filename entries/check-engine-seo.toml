@@ -1,0 +1,11 @@
+name = "Check Engine SEO"
+url = "https://checkengineseo.com/"
+category = "technical-audit"
+blurb = "Mac and Windows app that runs 203 checks on a website and gives a ranked fix plan; the check is free."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
