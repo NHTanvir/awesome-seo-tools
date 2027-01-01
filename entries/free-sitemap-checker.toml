@@ -1,0 +1,11 @@
+name = "Free Sitemap Checker"
+url = "https://sitemap.stunlist.com/"
+category = "technical-audit"
+blurb = "Finds a site's XML sitemap and checks sitemap URLs for errors, redirects, noindex and canonical issues."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
